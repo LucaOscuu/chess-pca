@@ -1,0 +1,24 @@
+{
+ "W": {
+  "region": "PC1_low",
+  "sign_train": 1.0,
+  "gap_test_pp": 8.362449979967252,
+  "signed_gap_test_pp": 8.362449979967252,
+  "n_test_win": 844,
+  "n_test_loss": 522,
+  "rb_test": 0.24945524867897806,
+  "placebo_p": 0.000999000999000999,
+  "placebo_p95_pp": 1.5544091198868428
+ },
+ "B": {
+  "region": "PC1_low",
+  "sign_train": 1.0,
+  "gap_test_pp": 5.949919260887096,
+  "signed_gap_test_pp": 5.949919260887096,
+  "n_test_win": 508,
+  "n_test_loss": 868,
+  "rb_test": 0.20027259697376532,
+  "placebo_p": 0.000999000999000999,
+  "placebo_p95_pp": 1.471574091653906
+ }
+}

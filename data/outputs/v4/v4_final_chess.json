@@ -1,0 +1,425 @@
+{
+ "depth1_vs_depth6": {
+  "n_games": {
+   "total": 3950,
+   "features": [
+    "material",
+    "mobility",
+    "captures_avail",
+    "checks_avail",
+    "attack_overlap",
+    "hanging_diff",
+    "center_core",
+    "center_ext",
+    "king_safety_diff",
+    "pawns_doubled_diff",
+    "pawns_isolated_diff",
+    "pawns_passed_diff",
+    "cnt_pawn",
+    "cnt_knight",
+    "cnt_bishop",
+    "cnt_rook",
+    "cnt_queen",
+    "delta_mobility"
+   ]
+  },
+  "main_split": {
+   "A_pca_map": {
+    "AUC": 0.6608845945394918,
+    "n_features": 48,
+    "evr": [
+     0.20608367584209727,
+     0.12420430472774042
+    ]
+   },
+   "B_mobility": {
+    "AUC": 0.6853625227060138,
+    "n_features": 32
+   },
+   "C_mobility_material": {
+    "AUC": 0.6947983890384124,
+    "n_features": 48
+   },
+   "AB_map_plus_mobility": {
+    "AUC": 0.6905015352492616,
+    "n_features": 80,
+    "evr": [
+     0.20608367584209727,
+     0.12420430472774042
+    ]
+   },
+   "AC_map_plus_mob_mat": {
+    "AUC": 0.7139815770088611,
+    "n_features": 96,
+    "evr": [
+     0.20608367584209727,
+     0.12420430472774042
+    ]
+   }
+  },
+  "bootstrap_ci95": {
+   "A_pca_map": [
+    0.6373149069271143,
+    0.6835769309972819
+   ],
+   "B_mobility": [
+    0.6615573226318383,
+    0.7078657320275432
+   ],
+   "C_mobility_material": [
+    0.6719493260168656,
+    0.7174213652192533
+   ],
+   "AB_map_plus_mobility": [
+    0.6677248804636585,
+    0.7120037333655717
+   ],
+   "AC_map_plus_mob_mat": [
+    0.691876497726069,
+    0.7353515346857734
+   ]
+  },
+  "diff_main": {
+   "A-B_mobility": {
+    "point": -0.024477928166522056,
+    "ci95": [
+     -0.041924010028041164,
+     -0.00929778610601986
+    ]
+   },
+   "A-C_mobility_material": {
+    "point": -0.033913794498920624,
+    "ci95": [
+     -0.05300464724100796,
+     -0.0150710558642219
+    ]
+   },
+   "AB_map_plus_mobility-B_mobility": {
+    "point": 0.0051390125432477785,
+    "ci95": [
+     -0.0035500269962082916,
+     0.01378950436600917
+    ]
+   },
+   "AC_map_plus_mob_mat-C_mobility_material": {
+    "point": 0.019183187970448712,
+    "ci95": [
+     0.009276783363368882,
+     0.02850328308725971
+    ]
+   },
+   "C-B_mobility": {
+    "point": 0.009435866332398568,
+    "ci95": [
+     -0.008209767197404383,
+     0.026595235143633225
+    ]
+   }
+  },
+  "placebo": {
+   "A_pca_map": {
+    "median": 0.5016750967919079,
+    "p95": 0.5613294428740767,
+    "max": 0.6133302870818789,
+    "n": 200
+   },
+   "B_mobility": {
+    "median": 0.5041482978045474,
+    "p95": 0.5755443552311682,
+    "max": 0.6314356757709287,
+    "n": 200
+   },
+   "C_mobility_material": {
+    "median": 0.49842018394304466,
+    "p95": 0.5767496053021167,
+    "max": 0.6045808518507514,
+    "n": 200
+   }
+  },
+  "random_planes": {
+   "n": 50,
+   "median": 0.6489678432642155,
+   "p5": 0.5999532817041523,
+   "p95": 0.6747622335853319,
+   "max": 0.6796579728972412,
+   "share_below_pca": 0.72
+  },
+  "repeated_splits": {
+   "A_pca_map": {
+    "mean": 0.6660733477244809,
+    "sd": 0.007840616887592706,
+    "min": 0.651749938272427,
+    "max": 0.685138151943061
+   },
+   "B_mobility": {
+    "mean": 0.6847489352633999,
+    "sd": 0.006243493593236124,
+    "min": 0.6709064886180502,
+    "max": 0.693536175431299
+   },
+   "C_mobility_material": {
+    "mean": 0.7027159107557607,
+    "sd": 0.009610798859652221,
+    "min": 0.68581741137611,
+    "max": 0.7170428548157239
+   },
+   "AB_map_plus_mobility": {
+    "mean": 0.6907876848113287,
+    "sd": 0.006359243161754619,
+    "min": 0.6792471387605103,
+    "max": 0.7036103202354766
+   },
+   "AC_map_plus_mob_mat": {
+    "mean": 0.7163778362667165,
+    "sd": 0.009576918502195343,
+    "min": 0.6976250508420051,
+    "max": 0.7288259057048572
+   }
+  },
+  "repeated_share_A_gt": {
+   "B_mobility": 0.0,
+   "C_mobility_material": 0.0
+  },
+  "repeated_increment": {
+   "AB_map_plus_mobility-B_mobility": {
+    "mean": 0.006038749547928773,
+    "sd": 0.004809449753388383,
+    "share_pos": 0.85
+   },
+   "AC_map_plus_mob_mat-C_mobility_material": {
+    "mean": 0.013661925510955736,
+    "sd": 0.005113030004513103,
+    "share_pos": 1.0
+   }
+  },
+  "repeated_mean_diff": {
+   "B_mobility": -0.018675587538919104,
+   "C_mobility_material": -0.036642563031279746
+  },
+  "criterion_adds": {
+   "B_mobility": false,
+   "C_mobility_material": false
+  },
+  "criterion_worse": {
+   "B_mobility": true,
+   "C_mobility_material": true
+  }
+ },
+ "depth3_vs_depth6": {
+  "n_games": {
+   "total": 3985,
+   "features": [
+    "material",
+    "mobility",
+    "captures_avail",
+    "checks_avail",
+    "attack_overlap",
+    "hanging_diff",
+    "center_core",
+    "center_ext",
+    "king_safety_diff",
+    "pawns_doubled_diff",
+    "pawns_isolated_diff",
+    "pawns_passed_diff",
+    "cnt_pawn",
+    "cnt_knight",
+    "cnt_bishop",
+    "cnt_rook",
+    "cnt_queen",
+    "delta_mobility"
+   ]
+  },
+  "main_split": {
+   "A_pca_map": {
+    "AUC": 0.5951196964387137,
+    "n_features": 48,
+    "evr": [
+     0.21655956244368127,
+     0.12488229381516998
+    ]
+   },
+   "B_mobility": {
+    "AUC": 0.5894500771390476,
+    "n_features": 32
+   },
+   "C_mobility_material": {
+    "AUC": 0.6242039371125425,
+    "n_features": 48
+   },
+   "AB_map_plus_mobility": {
+    "AUC": 0.5919374589632351,
+    "n_features": 80,
+    "evr": [
+     0.21655956244368127,
+     0.12488229381516998
+    ]
+   },
+   "AC_map_plus_mob_mat": {
+    "AUC": 0.6177216388120184,
+    "n_features": 96,
+    "evr": [
+     0.21655956244368127,
+     0.12488229381516998
+    ]
+   }
+  },
+  "bootstrap_ci95": {
+   "A_pca_map": [
+    0.5710303349808462,
+    0.6198867183880961
+   ],
+   "B_mobility": [
+    0.56481968495849,
+    0.6150731562156349
+   ],
+   "C_mobility_material": [
+    0.5992565548049771,
+    0.6491708307653884
+   ],
+   "AB_map_plus_mobility": [
+    0.5676421332269902,
+    0.6177208331822778
+   ],
+   "AC_map_plus_mob_mat": [
+    0.593206300628794,
+    0.6432705244246797
+   ]
+  },
+  "diff_main": {
+   "A-B_mobility": {
+    "point": 0.005669619299666029,
+    "ci95": [
+     -0.016406876251243742,
+     0.02875395765610076
+    ]
+   },
+   "A-C_mobility_material": {
+    "point": -0.029084240673828865,
+    "ci95": [
+     -0.049644364821371724,
+     -0.00835125859506237
+    ]
+   },
+   "AB_map_plus_mobility-B_mobility": {
+    "point": 0.0024873818241875068,
+    "ci95": [
+     -0.014161661691903102,
+     0.020076267960508012
+    ]
+   },
+   "AC_map_plus_mob_mat-C_mobility_material": {
+    "point": -0.0064822983005241586,
+    "ci95": [
+     -0.01373190857713694,
+     0.0010678622212017712
+    ]
+   },
+   "C-B_mobility": {
+    "point": 0.034753859973494894,
+    "ci95": [
+     0.011103340140904527,
+     0.05873239699016723
+    ]
+   }
+  },
+  "placebo": {
+   "A_pca_map": {
+    "median": 0.4967689212214958,
+    "p95": 0.5404932165975839,
+    "max": 0.5544917886188687,
+    "n": 200
+   },
+   "B_mobility": {
+    "median": 0.5018912158161231,
+    "p95": 0.5463691778145682,
+    "max": 0.5648743419012057,
+    "n": 200
+   },
+   "C_mobility_material": {
+    "median": 0.5000372603755041,
+    "p95": 0.5540384708341892,
+    "max": 0.6011740039395295,
+    "n": 200
+   }
+  },
+  "random_planes": {
+   "n": 50,
+   "median": 0.5783661224637768,
+   "p5": 0.5387118181854801,
+   "p95": 0.604164199425586,
+   "max": 0.6140469601575811,
+   "share_below_pca": 0.78
+  },
+  "repeated_splits": {
+   "A_pca_map": {
+    "mean": 0.6006204356040009,
+    "sd": 0.009451175252833684,
+    "min": 0.5843595042154577,
+    "max": 0.6217830197419567
+   },
+   "B_mobility": {
+    "mean": 0.588407995069546,
+    "sd": 0.006898149629361343,
+    "min": 0.5771571743342477,
+    "max": 0.601625156594281
+   },
+   "C_mobility_material": {
+    "mean": 0.6377121323810789,
+    "sd": 0.008346043728608253,
+    "min": 0.6155665792558398,
+    "max": 0.6494473379979295
+   },
+   "AB_map_plus_mobility": {
+    "mean": 0.5976391523969499,
+    "sd": 0.008009795552426136,
+    "min": 0.5849274731826001,
+    "max": 0.6152332499506552
+   },
+   "AC_map_plus_mob_mat": {
+    "mean": 0.6283717115201025,
+    "sd": 0.00937614569443212,
+    "min": 0.6118566543002502,
+    "max": 0.6448804244057473
+   }
+  },
+  "repeated_share_A_gt": {
+   "B_mobility": 0.85,
+   "C_mobility_material": 0.0
+  },
+  "repeated_increment": {
+   "AB_map_plus_mobility-B_mobility": {
+    "mean": 0.009231157327403905,
+    "sd": 0.008607616309553734,
+    "share_pos": 0.85
+   },
+   "AC_map_plus_mob_mat-C_mobility_material": {
+    "mean": -0.009340420860976495,
+    "sd": 0.004572861689691287,
+    "share_pos": 0.0
+   }
+  },
+  "repeated_mean_diff": {
+   "B_mobility": 0.012212440534454787,
+   "C_mobility_material": -0.0370916967770782
+  },
+  "criterion_adds": {
+   "B_mobility": false,
+   "C_mobility_material": false
+  },
+  "criterion_worse": {
+   "B_mobility": false,
+   "C_mobility_material": true
+  }
+ },
+ "design": {
+  "seed": 20261128,
+  "n_splits": 20,
+  "n_boot": 2000,
+  "n_placebo": 200,
+  "n_random_planes": 50,
+  "min_positions": 5,
+  "classifier": "LogisticRegression L2 C=1",
+  "unit": "game (mean of the two perspectives)",
+  "grids": "A, C: 4x4 training quartiles; B: 16 training quantile bins"
+ }
+}

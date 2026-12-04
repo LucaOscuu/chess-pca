@@ -1,0 +1,15 @@
+{
+ "choices_10_blocks": {
+  "ARI": 0.41601331242599765,
+  "p": 0.000999000999000999,
+  "ARI_test": 0.8050513022888713,
+  "n_features": 30
+ },
+ "state_10_blocks": {
+  "ARI": 0.2953869761196893,
+  "p": 0.000999000999000999,
+  "ARI_test": 0.34591194968553457,
+  "n_features": 60
+ },
+ "note": "POST HOC, non nel piano. Confronto con P5: ARI mappa 0,68 (test 0,63), scelte finali 0,27 (test 0,29)."
+}

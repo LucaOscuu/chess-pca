@@ -1,0 +1,134 @@
+{
+ "note": "POST HOC, non nel piano; vedi REGISTRO_V4.md",
+ "a_paired_bootstrap_difference": {
+  "completo|cash_rel": {
+   "diff_pp": 2.7761306119602205,
+   "ci95": [
+    -0.961314206692933,
+    6.349970668823386
+   ],
+   "n_traj": 1071
+  },
+  "completo|trade_freq": {
+   "diff_pp": 3.15995802584762,
+   "ci95": [
+    -0.8995313217397151,
+    7.109596632451347
+   ],
+   "n_traj": 1071
+  },
+  "solo_comportamento|cash_rel": {
+   "diff_pp": 4.874305289441377,
+   "ci95": [
+    0.44141143012292067,
+    9.019007088695155
+   ],
+   "n_traj": 1082
+  },
+  "solo_comportamento|trade_freq": {
+   "diff_pp": 2.735797096379036,
+   "ci95": [
+    -0.21709124582466638,
+    5.7330488903737455
+   ],
+   "n_traj": 1082
+  }
+ },
+ "b_p3b_min3_trader": {
+  "completo|cash_rel": {
+   "region": "PC1_high",
+   "sign": -1.0,
+   "gap_test_pp": 5.792621641317365,
+   "p": 0.001999000499750125,
+   "placebo_p95": 2.7331204680995587,
+   "min_obs": 3,
+   "perm_unit": "trader"
+  },
+  "completo|trade_freq": {
+   "region": "PC1_low",
+   "sign": 1.0,
+   "gap_test_pp": 3.322402148460937,
+   "p": 0.04547726136931534,
+   "placebo_p95": 3.190227587803489,
+   "min_obs": 3,
+   "perm_unit": "trader"
+  },
+  "solo_comportamento|cash_rel": {
+   "region": "PC1_high",
+   "sign": 1.0,
+   "gap_test_pp": 7.616125550982934,
+   "p": 0.0024987506246876563,
+   "placebo_p95": 3.343723069343071,
+   "min_obs": 3,
+   "perm_unit": "trader"
+  },
+  "solo_comportamento|trade_freq": {
+   "region": "PC1_low",
+   "sign": -1.0,
+   "gap_test_pp": 3.40381370255081,
+   "p": 0.04447776111944028,
+   "placebo_p95": 3.2591508278951684,
+   "min_obs": 3,
+   "perm_unit": "trader"
+  }
+ },
+ "c_clean_maps": {
+  "beh_no_orders|trade_freq": {
+   "features": [
+    "assets_rel",
+    "mkt_frac",
+    "cancel",
+    "bid_dev",
+    "ask_dev",
+    "buy_q",
+    "sell_q"
+   ],
+   "P3a_map": {
+    "region": "PC1_low",
+    "sign": -1.0,
+    "gap_test_pp": 10.86081041903796,
+    "placebo_p95": 2.48558043536687,
+    "p": 0.000999000999000999,
+    "n_test": 1082
+   },
+   "P3b": {
+    "region": "PC2_low",
+    "sign": -1.0,
+    "gap_test_pp": 6.109144077089098,
+    "p": 0.004997501249375313,
+    "placebo_p95": 3.2609997214656925,
+    "min_obs": 3,
+    "perm_unit": "trader"
+   }
+  },
+  "beh_no_assets|cash_rel": {
+   "features": [
+    "n_bid",
+    "n_ask",
+    "mkt_frac",
+    "cancel",
+    "bid_dev",
+    "ask_dev",
+    "buy_q",
+    "sell_q"
+   ],
+   "P3a_map": {
+    "region": "PC1_high",
+    "sign": 1.0,
+    "gap_test_pp": 8.98481216881497,
+    "placebo_p95": 2.619952407258694,
+    "p": 0.000999000999000999,
+    "n_test": 1082
+   },
+   "P3b": {
+    "region": "PC1_high",
+    "sign": 1.0,
+    "gap_test_pp": 8.228389039433162,
+    "p": 0.0004997501249375312,
+    "placebo_p95": 3.192850705003926,
+    "min_obs": 3,
+    "perm_unit": "trader"
+   }
+  }
+ }
+}

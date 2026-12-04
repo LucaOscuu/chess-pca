@@ -1,0 +1,304 @@
+% FILE GENERATO DA paper/v4/make_numbers_v4_final.py -- NON MODIFICARE A MANO
+% Controlli finali (mail del prof. Ghiaie del 28/11/2026). Da caricare dopo numbers_v4.
+\makeatletter
+\expandafter\def\csname val@v4f.h.R\endcsname{20}  % repliche | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.ntrain\endcsname{80}  % corse di training per replica | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.ntest\endcsname{80}  % corse di test nuove per replica | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.p5.map\endcsname{0.63}  % ARI test sulla divisione di P5, M1_map_cells (riproduzione) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.p5.final\endcsname{0.29}  % ARI test sulla divisione di P5, M2_final_choices (riproduzione) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.p5.raw\endcsname{0.81}  % ARI test sulla divisione di P5, M3_raw_choice_path (riproduzione) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.map.mean\endcsname{0.54}  % ARI test medio M1_map_cells | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.map.sd\endcsname{0.13}  % deviazione standard ARI test M1_map_cells | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.map.min\endcsname{0.32}  % ARI test minimo M1_map_cells | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.map.max\endcsname{0.76}  % ARI test massimo M1_map_cells | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.map.share\endcsname{65}  % % repliche con ARI >= 0,5 M1_map_cells | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.final.mean\endcsname{0.15}  % ARI test medio M2_final_choices | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.final.sd\endcsname{0.07}  % deviazione standard ARI test M2_final_choices | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.final.min\endcsname{0.08}  % ARI test minimo M2_final_choices | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.final.max\endcsname{0.35}  % ARI test massimo M2_final_choices | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.final.share\endcsname{0}  % % repliche con ARI >= 0,5 M2_final_choices | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.raw.mean\endcsname{0.36}  % ARI test medio M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.raw.sd\endcsname{0.20}  % deviazione standard ARI test M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.raw.min\endcsname{0.15}  % ARI test minimo M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.raw.max\endcsname{1.00}  % ARI test massimo M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.raw.share\endcsname{15}  % % repliche con ARI >= 0,5 M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.rawstate.mean\endcsname{0.30}  % ARI test medio M4_raw_state_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.rawstate.sd\endcsname{0.20}  % deviazione standard ARI test M4_raw_state_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.rawstate.min\endcsname{0.10}  % ARI test minimo M4_raw_state_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.rawstate.max\endcsname{1.00}  % ARI test massimo M4_raw_state_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.rawstate.share\endcsname{5}  % % repliche con ARI >= 0,5 M4_raw_state_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.mappath.mean\endcsname{0.49}  % ARI test medio M5_map_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.mappath.sd\endcsname{0.24}  % deviazione standard ARI test M5_map_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.mappath.min\endcsname{0.22}  % ARI test minimo M5_map_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.mappath.max\endcsname{1.00}  % ARI test massimo M5_map_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.mappath.share\endcsname{45}  % % repliche con ARI >= 0,5 M5_map_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapfinal\endcsname{0.39}  % differenza media M1_map_cells-M2_final_choices | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapfinal.lo\endcsname{0.32}  % IC 95% basso (t, repliche) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapfinal.hi\endcsname{0.45}  % IC 95% alto | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapfinal.share\endcsname{100}  % % repliche con differenza > 0 | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapfinal.wp\endcsname{0.0001}  % p test di Wilcoxon (pareggi esclusi) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapfinal.ties\endcsname{0}  % % repliche con pareggio | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapraw\endcsname{0.18}  % differenza media M1_map_cells-M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapraw.lo\endcsname{0.07}  % IC 95% basso (t, repliche) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapraw.hi\endcsname{0.28}  % IC 95% alto | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapraw.share\endcsname{85}  % % repliche con differenza > 0 | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapraw.wp\endcsname{0.006}  % p test di Wilcoxon (pareggi esclusi) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.mapraw.ties\endcsname{0}  % % repliche con pareggio | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathraw\endcsname{0.13}  % differenza media M5_map_path-M3_raw_choice_path | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathraw.lo\endcsname{0.05}  % IC 95% basso (t, repliche) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathraw.hi\endcsname{0.21}  % IC 95% alto | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathraw.share\endcsname{90}  % % repliche con differenza > 0 | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathraw.wp\endcsname{0.0000}  % p test di Wilcoxon (pareggi esclusi) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathraw.ties\endcsname{10}  % % repliche con pareggio | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathmap\endcsname{-0.05}  % differenza media M5_map_path-M1_map_cells | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathmap.lo\endcsname{-0.17}  % IC 95% basso (t, repliche) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathmap.hi\endcsname{0.08}  % IC 95% alto | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathmap.share\endcsname{25}  % % repliche con differenza > 0 | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathmap.wp\endcsname{0.332}  % p test di Wilcoxon (pareggi esclusi) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.d.pathmap.ties\endcsname{0}  % % repliche con pareggio | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.coh.ir\endcsname{0.987}  % controllo coerenza IR (rif. 0,965) | v4_final_horse.json
+\expandafter\def\csname val@v4f.h.coh.rl\endcsname{0.229}  % controllo coerenza RL (rif. 0,207) | v4_final_horse.json
+\expandafter\def\csname val@v4f.c.d1.map\endcsname{0.661}  % AUC test depth1_vs_depth6 A_pca_map | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.map.lo\endcsname{0.637}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.map.hi\endcsname{0.684}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.map.rmean\endcsname{0.666}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.map.rsd\endcsname{0.008}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mob\endcsname{0.685}  % AUC test depth1_vs_depth6 B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mob.lo\endcsname{0.662}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mob.hi\endcsname{0.708}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mob.rmean\endcsname{0.685}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mob.rsd\endcsname{0.006}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mm\endcsname{0.695}  % AUC test depth1_vs_depth6 C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mm.lo\endcsname{0.672}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mm.hi\endcsname{0.717}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mm.rmean\endcsname{0.703}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mm.rsd\endcsname{0.010}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmob\endcsname{0.691}  % AUC test depth1_vs_depth6 AB_map_plus_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmob.lo\endcsname{0.668}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmob.hi\endcsname{0.712}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmob.rmean\endcsname{0.691}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmob.rsd\endcsname{0.006}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmm\endcsname{0.714}  % AUC test depth1_vs_depth6 AC_map_plus_mob_mat | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmm.lo\endcsname{0.692}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmm.hi\endcsname{0.735}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmm.rmean\endcsname{0.716}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.mapmm.rsd\endcsname{0.010}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.mapmob\endcsname{-0.024}  % differenza AUC A-B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.mapmob.lo\endcsname{-0.042}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.mapmob.hi\endcsname{-0.009}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.mapmm\endcsname{-0.034}  % differenza AUC A-C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.mapmm.lo\endcsname{-0.053}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.mapmm.hi\endcsname{-0.015}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.incmob\endcsname{0.005}  % differenza AUC AB_map_plus_mobility-B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.incmob.lo\endcsname{-0.004}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.incmob.hi\endcsname{0.014}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.incmm\endcsname{0.019}  % differenza AUC AC_map_plus_mob_mat-C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.incmm.lo\endcsname{0.009}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.d.incmm.hi\endcsname{0.029}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.share.mob\endcsname{0}  % % divisioni con mappa > B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.share.mm\endcsname{0}  % % divisioni con mappa > C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.share.incmob\endcsname{85}  % % divisioni con incremento > 0 AB_map_plus_mobility-B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.share.incmm\endcsname{100}  % % divisioni con incremento > 0 AC_map_plus_mob_mat-C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.plac.p95\endcsname{0.577}  % placebo comune: p95 massimo fra i tre metodi | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.plac.med\endcsname{0.50}  % placebo: mediana media | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.rand.share\endcsname{72}  % % piani casuali sotto la mappa | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.rand.med\endcsname{0.649}  % AUC mediano piani casuali | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.ratio.best\endcsname{95}  % AUC mappa / migliore misura nota (%) | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d1.ngames\endcsname{3950}  % partite nei due corpora | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.map\endcsname{0.595}  % AUC test depth3_vs_depth6 A_pca_map | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.map.lo\endcsname{0.571}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.map.hi\endcsname{0.620}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.map.rmean\endcsname{0.601}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.map.rsd\endcsname{0.009}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mob\endcsname{0.589}  % AUC test depth3_vs_depth6 B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mob.lo\endcsname{0.565}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mob.hi\endcsname{0.615}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mob.rmean\endcsname{0.588}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mob.rsd\endcsname{0.007}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mm\endcsname{0.624}  % AUC test depth3_vs_depth6 C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mm.lo\endcsname{0.599}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mm.hi\endcsname{0.649}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mm.rmean\endcsname{0.638}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mm.rsd\endcsname{0.008}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmob\endcsname{0.592}  % AUC test depth3_vs_depth6 AB_map_plus_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmob.lo\endcsname{0.568}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmob.hi\endcsname{0.618}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmob.rmean\endcsname{0.598}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmob.rsd\endcsname{0.008}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmm\endcsname{0.618}  % AUC test depth3_vs_depth6 AC_map_plus_mob_mat | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmm.lo\endcsname{0.593}  % IC 95% bootstrap basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmm.hi\endcsname{0.643}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmm.rmean\endcsname{0.628}  % AUC medio su 20 divisioni | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.mapmm.rsd\endcsname{0.009}  % deviazione standard | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.mapmob\endcsname{0.006}  % differenza AUC A-B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.mapmob.lo\endcsname{-0.016}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.mapmob.hi\endcsname{0.029}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.mapmm\endcsname{-0.029}  % differenza AUC A-C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.mapmm.lo\endcsname{-0.050}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.mapmm.hi\endcsname{-0.008}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.incmob\endcsname{0.002}  % differenza AUC AB_map_plus_mobility-B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.incmob.lo\endcsname{-0.014}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.incmob.hi\endcsname{0.020}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.incmm\endcsname{-0.006}  % differenza AUC AC_map_plus_mob_mat-C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.incmm.lo\endcsname{-0.014}  % IC 95% basso | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.d.incmm.hi\endcsname{0.001}  % IC 95% alto | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.share.mob\endcsname{85}  % % divisioni con mappa > B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.share.mm\endcsname{0}  % % divisioni con mappa > C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.share.incmob\endcsname{85}  % % divisioni con incremento > 0 AB_map_plus_mobility-B_mobility | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.share.incmm\endcsname{0}  % % divisioni con incremento > 0 AC_map_plus_mob_mat-C_mobility_material | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.plac.p95\endcsname{0.554}  % placebo comune: p95 massimo fra i tre metodi | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.plac.med\endcsname{0.50}  % placebo: mediana media | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.rand.share\endcsname{78}  % % piani casuali sotto la mappa | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.rand.med\endcsname{0.578}  % AUC mediano piani casuali | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.ratio.best\endcsname{95}  % AUC mappa / migliore misura nota (%) | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.d3.ngames\endcsname{3985}  % partite nei due corpora | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.nsplit\endcsname{20}  % divisioni ripetute | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.nplac\endcsname{200}  % permutazioni placebo | v4_final_chess.json
+\expandafter\def\csname val@v4f.c.nrand\endcsname{50}  % piani casuali | v4_final_chess.json
+\expandafter\def\csname val@v4f.cx.d1.len\endcsname{0.748}  % AUC della sola lunghezza della partita (post hoc) | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.len.lo\endcsname{0.727}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.len.hi\endcsname{0.769}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.maplen\endcsname{0.767}  % AUC A + lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.map\endcsname{0.019}  % incremento di A sulla lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.map.lo\endcsname{0.010}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.map.hi\endcsname{0.028}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.map.share\endcsname{100}  % % divisioni con incremento > 0 | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.moblen\endcsname{0.772}  % AUC B + lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mob\endcsname{0.024}  % incremento di B sulla lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mob.lo\endcsname{0.018}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mob.hi\endcsname{0.031}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mob.share\endcsname{100}  % % divisioni con incremento > 0 | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.mmlen\endcsname{0.811}  % AUC C + lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mm\endcsname{0.063}  % incremento di C sulla lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mm.lo\endcsname{0.049}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mm.hi\endcsname{0.078}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.inc.mm.share\endcsname{100}  % % divisioni con incremento > 0 | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.rpmm.med\endcsname{0.705}  % AUC mediano piano casuale + mobilita' + materiale | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.rpmm.gain\endcsname{0.010}  % guadagno mediano del piano casuale su mobilita' + materiale | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.rpmm.mapgain\endcsname{0.019}  % guadagno della mappa su mobilita' + materiale | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d1.rpmm.share\endcsname{82}  % % piani casuali (+ mob + mat) sotto la mappa (+ mob + mat) | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.len\endcsname{0.587}  % AUC della sola lunghezza della partita (post hoc) | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.len.lo\endcsname{0.561}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.len.hi\endcsname{0.612}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.maplen\endcsname{0.618}  % AUC A + lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.map\endcsname{0.031}  % incremento di A sulla lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.map.lo\endcsname{0.011}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.map.hi\endcsname{0.052}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.map.share\endcsname{100}  % % divisioni con incremento > 0 | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.moblen\endcsname{0.601}  % AUC B + lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mob\endcsname{0.014}  % incremento di B sulla lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mob.lo\endcsname{-0.000}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mob.hi\endcsname{0.029}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mob.share\endcsname{100}  % % divisioni con incremento > 0 | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.mmlen\endcsname{0.647}  % AUC C + lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mm\endcsname{0.060}  % incremento di C sulla lunghezza | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mm.lo\endcsname{0.037}  % IC 95% basso | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mm.hi\endcsname{0.086}  % IC 95% alto | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.inc.mm.share\endcsname{100}  % % divisioni con incremento > 0 | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.rpmm.med\endcsname{0.623}  % AUC mediano piano casuale + mobilita' + materiale | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.rpmm.gain\endcsname{-0.001}  % guadagno mediano del piano casuale su mobilita' + materiale | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.rpmm.mapgain\endcsname{-0.006}  % guadagno della mappa su mobilita' + materiale | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.cx.d3.rpmm.share\endcsname{6}  % % piani casuali (+ mob + mat) sotto la mappa (+ mob + mat) | v4_final_chess_extra.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.old.obs\endcsname{22.6}  % T1_angle skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.old.ratio\endcsname{5.5}  % T1_angle skill rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.old.p95\endcsname{7.4}  % T1_angle skill null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.old.p\endcsname{0.001}  % T1_angle skill p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.new.obs\endcsname{22.6}  % T1_angle skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.new.ratio\endcsname{4.7}  % T1_angle skill rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.new.p95\endcsname{9.0}  % T1_angle skill null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.angle.new.p\endcsname{0.001}  % T1_angle skill p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.old.obs\endcsname{0.0443}  % T3_flow skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.old.ratio\endcsname{8.1}  % T3_flow skill rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.old.p95\endcsname{0.0083}  % T3_flow skill null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.old.p\endcsname{0.001}  % T3_flow skill p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.new.obs\endcsname{0.0443}  % T3_flow skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.new.ratio\endcsname{7.3}  % T3_flow skill rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.new.p95\endcsname{0.0091}  % T3_flow skill null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.skill.flow.new.p\endcsname{0.001}  % T3_flow skill p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.old.obs\endcsname{7.5}  % T1_angle rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.old.ratio\endcsname{2.4}  % T1_angle rep rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.old.p95\endcsname{5.4}  % T1_angle rep null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.old.p\endcsname{0.002}  % T1_angle rep p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.new.obs\endcsname{7.5}  % T1_angle rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.new.ratio\endcsname{2.5}  % T1_angle rep rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.new.p95\endcsname{5.6}  % T1_angle rep null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.angle.new.p\endcsname{0.006}  % T1_angle rep p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.old.obs\endcsname{0.0380}  % T3_flow rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.old.ratio\endcsname{7.7}  % T3_flow rep rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.old.p95\endcsname{0.0076}  % T3_flow rep null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.old.p\endcsname{0.001}  % T3_flow rep p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.new.obs\endcsname{0.0380}  % T3_flow rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.new.ratio\endcsname{6.8}  % T3_flow rep rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.new.p95\endcsname{0.0088}  % T3_flow rep null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.full.rep.flow.new.p\endcsname{0.001}  % T3_flow rep p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.old.obs\endcsname{10.5}  % T1_angle skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.old.ratio\endcsname{2.6}  % T1_angle skill rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.old.p95\endcsname{6.6}  % T1_angle skill null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.old.p\endcsname{0.003}  % T1_angle skill p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.new.obs\endcsname{10.5}  % T1_angle skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.new.ratio\endcsname{2.2}  % T1_angle skill rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.new.p95\endcsname{8.3}  % T1_angle skill null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.angle.new.p\endcsname{0.002}  % T1_angle skill p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.old.obs\endcsname{0.0223}  % T3_flow skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.old.ratio\endcsname{3.6}  % T3_flow skill rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.old.p95\endcsname{0.0093}  % T3_flow skill null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.old.p\endcsname{0.001}  % T3_flow skill p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.new.obs\endcsname{0.0223}  % T3_flow skill osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.new.ratio\endcsname{3.2}  % T3_flow skill rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.new.p95\endcsname{0.0106}  % T3_flow skill null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.skill.flow.new.p\endcsname{0.001}  % T3_flow skill p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.old.obs\endcsname{10.1}  % T1_angle rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.old.ratio\endcsname{3.2}  % T1_angle rep rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.old.p95\endcsname{5.3}  % T1_angle rep null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.old.p\endcsname{0.001}  % T1_angle rep p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.new.obs\endcsname{10.1}  % T1_angle rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.new.ratio\endcsname{3.0}  % T1_angle rep rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.new.p95\endcsname{5.9}  % T1_angle rep null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.angle.new.p\endcsname{0.001}  % T1_angle rep p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.old.obs\endcsname{0.0183}  % T3_flow rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.old.ratio\endcsname{3.3}  % T3_flow rep rapporto con la mediana del null (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.old.p95\endcsname{0.0082}  % T3_flow rep null p95 (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.old.p\endcsname{0.001}  % T3_flow rep p (old) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.new.obs\endcsname{0.0183}  % T3_flow rep osservato | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.new.ratio\endcsname{3.3}  % T3_flow rep rapporto con la mediana del null (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.new.p95\endcsname{0.0085}  % T3_flow rep null p95 (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.beh.rep.flow.new.p\endcsname{0.001}  % T3_flow rep p (new) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.pmax.new\endcsname{0.006}  % p massimo con gli schemi nuovi | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.ratio.min.new\endcsname{2.2}  % rapporto minimo con gli schemi nuovi | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.ratio.max.new\endcsname{7.3}  % rapporto massimo con gli schemi nuovi | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.nheld\endcsname{8}  % confronti che reggono (su 8) | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.sametraders\endcsname{100}  % % mercati con gli stessi trader nelle due ripetizioni | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.nperm\endcsname{1,000}  % permutazioni | v4_final_markets.json
+\expandafter\def\csname val@v4f.m.nmk\endcsname{166}  % mercati | v4_final_markets.json
+\expandafter\def\csname val@v4f.rh.map3.mean\endcsname{0.66}  % ARI medio mappa griglia 3x3 | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.map3.share\endcsname{95}  % % repliche ARI >= 0,5, griglia 3x3 | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.map5.mean\endcsname{0.68}  % ARI medio mappa griglia 5x5 | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.map5.share\endcsname{90}  % % repliche ARI >= 0,5, griglia 5x5 | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.map3.gtraw\endcsname{95}  % % repliche mappa 3x3 > traiettoria grezza | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.map5.gtraw\endcsname{95}  % % repliche mappa 5x5 > traiettoria grezza | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.c1.map\endcsname{0.00}  % controesempio: ARI medio mappa, gruppi finti | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rh.c1.raw\endcsname{0.01}  % controesempio: ARI medio grezza | v4_final_robust_horse.json
+\expandafter\def\csname val@v4f.rc.d1.g3.map\endcsname{0.673}  % AUC depth1_vs_depth6 griglia 3x3 A_pca_map | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d1.g3.mob\endcsname{0.678}  % AUC depth1_vs_depth6 griglia 3x3 B_mobility | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d1.g3.mm\endcsname{0.674}  % AUC depth1_vs_depth6 griglia 3x3 C_mobility_material | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d1.g5.map\endcsname{0.677}  % AUC depth1_vs_depth6 griglia 5x5 A_pca_map | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d1.g5.mob\endcsname{0.692}  % AUC depth1_vs_depth6 griglia 5x5 B_mobility | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d1.g5.mm\endcsname{0.729}  % AUC depth1_vs_depth6 griglia 5x5 C_mobility_material | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d3.g3.map\endcsname{0.605}  % AUC depth3_vs_depth6 griglia 3x3 A_pca_map | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d3.g3.mob\endcsname{0.596}  % AUC depth3_vs_depth6 griglia 3x3 B_mobility | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d3.g3.mm\endcsname{0.610}  % AUC depth3_vs_depth6 griglia 3x3 C_mobility_material | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d3.g5.map\endcsname{0.595}  % AUC depth3_vs_depth6 griglia 5x5 A_pca_map | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d3.g5.mob\endcsname{0.588}  % AUC depth3_vs_depth6 griglia 5x5 B_mobility | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.d3.g5.mm\endcsname{0.637}  % AUC depth3_vs_depth6 griglia 5x5 C_mobility_material | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.c2.map\endcsname{0.49}  % controesempio depth6 vs depth6: AUC medio A_pca_map | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.c2.mob\endcsname{0.51}  % controesempio depth6 vs depth6: AUC medio B_mobility | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rc.c2.mm\endcsname{0.49}  % controesempio depth6 vs depth6: AUC medio C_mobility_material | v4_final_robust_chess.json
+\expandafter\def\csname val@v4f.rm.pmax\endcsname{0.008}  % p massimo con 5.000 permutazioni | v4_final_robust_markets.json
+\expandafter\def\csname val@v4f.rm.nperm\endcsname{5,000}  % permutazioni R3 | v4_final_robust_markets.json
+\expandafter\def\csname val@v4f.l.proj.raw\endcsname{0.30}  % stima grezza aggregata completo|proj~err | risultati_ldt_grezzo_vs_cella.json
+\expandafter\def\csname val@v4f.l.proj.raw.lo\endcsname{0.25}  % IC 95% basso | risultati_ldt_grezzo_vs_cella.json
+\expandafter\def\csname val@v4f.l.proj.raw.hi\endcsname{0.34}  % IC 95% alto | risultati_ldt_grezzo_vs_cella.json
+\expandafter\def\csname val@v4f.l.bid.raw\endcsname{-0.04}  % stima grezza aggregata completo|dbid~over | risultati_ldt_grezzo_vs_cella.json
+\expandafter\def\csname val@v4f.l.bid.raw.lo\endcsname{-0.06}  % IC 95% basso | risultati_ldt_grezzo_vs_cella.json
+\expandafter\def\csname val@v4f.l.bid.raw.hi\endcsname{-0.01}  % IC 95% alto | risultati_ldt_grezzo_vs_cella.json
+\makeatother

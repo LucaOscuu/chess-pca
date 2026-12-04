@@ -1,0 +1,58 @@
+{
+ "depth1_vs_depth6": {
+  "map": {
+   "dist": 0.0036808561095859685,
+   "cells_used": 16,
+   "null_median": 0.00017712313189865563,
+   "null_p95": 0.0002955227299970452,
+   "ratio": 20.78134047275113,
+   "p": 0.0033222591362126247
+  },
+  "single": {
+   "dist": 0.00014110669491841136,
+   "cells_used": 16,
+   "null_median": 1.951436336708084e-05,
+   "null_p95": 3.712524902178085e-05,
+   "ratio": 7.2309145968065245,
+   "p": 0.0033222591362126247
+  },
+  "criterion_adds": true,
+  "evr_map": [
+   0.20676160030496785,
+   0.12440071285344527
+  ],
+  "n_games": 3950
+ },
+ "depth3_vs_depth6": {
+  "map": {
+   "dist": 0.0020924442901915853,
+   "cells_used": 16,
+   "null_median": 0.00014795472649466965,
+   "null_p95": 0.00022897643399575298,
+   "ratio": 14.142463304590473,
+   "p": 0.0033222591362126247
+  },
+  "single": {
+   "dist": 8.971089931806074e-05,
+   "cells_used": 16,
+   "null_median": 1.7058692424829657e-05,
+   "null_p95": 3.4172808327296845e-05,
+   "ratio": 5.258955205000513,
+   "p": 0.0033222591362126247
+  },
+  "criterion_adds": true,
+  "evr_map": [
+   0.21744871889058767,
+   0.12453218685915858
+  ],
+  "n_games": 3985
+ },
+ "design": {
+  "perms": 300,
+  "min_cell": 30,
+  "seed": 20261122,
+  "grid_map": "4x4 quartiles of PC1, PC2 (pooled)",
+  "grid_single": "16 quantile bins of standardized mobility (pooled)",
+  "permutation_unit": "game"
+ }
+}

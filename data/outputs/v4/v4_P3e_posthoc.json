@@ -1,0 +1,39 @@
+{
+ "depth1_vs_depth6": {
+  "pca_plane": {
+   "ratio": 19.99643705679026,
+   "p": 0.0033222591362126247
+  },
+  "mobility_material_plane": {
+   "ratio": 12.083260738535424,
+   "p": 0.0033222591362126247
+  },
+  "random_planes": {
+   "n": 50,
+   "median_ratio": 13.371871483761964,
+   "p5": 5.089144777269717,
+   "p95": 34.62175714114965,
+   "max": 73.92587778745575,
+   "share_below_pca": 0.78
+  }
+ },
+ "depth3_vs_depth6": {
+  "pca_plane": {
+   "ratio": 14.198900819716158,
+   "p": 0.0033222591362126247
+  },
+  "mobility_material_plane": {
+   "ratio": 36.191434568121466,
+   "p": 0.0033222591362126247
+  },
+  "random_planes": {
+   "n": 50,
+   "median_ratio": 4.8094089491683185,
+   "p5": 2.0943420986923797,
+   "p95": 10.839505038340736,
+   "max": 14.57145877962248,
+   "share_below_pca": 0.98
+  }
+ },
+ "note": "POST HOC, non nel piano: controllo che il vantaggio non venga solo dal numero di dimensioni."
+}

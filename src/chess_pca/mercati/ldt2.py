@@ -1,5 +1,5 @@
 import numpy as np, pandas as pd, json
-P='work/mercati/rep/data/proc/'
+P='/home/claude/mercati/rep/data/proc/'
 D=pd.read_parquet('panel.parquet'); D['market']=D.slab+':'+D.mlab
 t=pd.read_stata(P+'trades.dta'); t['rep']=t.rep.cat.codes+1; t['slab']=t.slab.astype(str)
 v=t.groupby(['slab','mid','rep','period']).apply(lambda x:(x.price*x.volume).sum()/x.volume.sum()).rename('vwap').reset_index()

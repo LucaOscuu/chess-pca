@@ -1,0 +1,366 @@
+{
+ "reproduction": {
+  "completo": {
+   "region": "PC1_low",
+   "sign": 1.0,
+   "gap_test_pp": 7.541226195457954,
+   "placebo_p95": 2.602952229562023,
+   "p": 0.000999000999000999,
+   "n_test": 1071
+  },
+  "solo_comportamento": {
+   "region": "PC1_low",
+   "sign": -1.0,
+   "gap_test_pp": 9.382840333932958,
+   "placebo_p95": 2.6645332784426254,
+   "p": 0.000999000999000999,
+   "n_test": 1082
+  }
+ },
+ "P2": {
+  "completo": {
+   "P2a_bootstrap_markets": {
+    "ci95": [
+     3.619113595591298,
+     11.624233510570004
+    ],
+    "n_boot": 2000,
+    "n_test_markets": 83,
+    "holds": true
+   },
+   "P2b_leave_one_market_out": {
+    "n": 166,
+    "min": 7.078750327479338,
+    "median": 7.5048412558774675,
+    "max": 9.257391004479162,
+    "share_positive": 1.0,
+    "placebo_p95_ref": 2.602952229562023,
+    "regions": {
+     "PC1_low": 160,
+     "PC1_high": 6
+    },
+    "holds": true
+   },
+   "P2c_flow_skill_lomo": {
+    "n": 166,
+    "min": 7.174472432277497,
+    "median": 7.988533590570326,
+    "max": 8.840746604269885,
+    "perms": 100,
+    "holds": true
+   }
+  },
+  "solo_comportamento": {
+   "P2a_bootstrap_markets": {
+    "ci95": [
+     6.18389427157055,
+     12.369189889985659
+    ],
+    "n_boot": 2000,
+    "n_test_markets": 83,
+    "holds": true
+   },
+   "P2b_leave_one_market_out": {
+    "n": 166,
+    "min": 8.94126984126984,
+    "median": 9.377565645791655,
+    "max": 9.77940401129031,
+    "share_positive": 1.0,
+    "placebo_p95_ref": 2.6645332784426254,
+    "regions": {
+     "PC1_low": 165,
+     "PC1_high": 1
+    },
+    "holds": true
+   },
+   "P2c_flow_skill_lomo": {
+    "n": 166,
+    "min": 3.3235553605593813,
+    "median": 3.64859438734543,
+    "max": 4.1321797475915965,
+    "perms": 100,
+    "holds": true
+   }
+  }
+ },
+ "P3": {
+  "completo": {
+   "P3c": {
+    "cash_rel": {
+     "corr_PC1": -0.6617882517263672,
+     "corr_PC2": 0.5546346142692588
+    },
+    "trade_freq": {
+     "corr_PC1": 0.49223814552143585,
+     "corr_PC2": 0.35412619236777
+    },
+    "note": "posizioni del test, mappa stimata sul training (divisione di riferimento)"
+   },
+   "cash_rel": {
+    "P3a_single": {
+     "region": "cash_rel_high",
+     "sign": 1.0,
+     "gap_test_pp": 4.765095583497733,
+     "placebo_p95": 2.906235338383737,
+     "p": 0.001998001998001998,
+     "n_test": 1071
+    },
+    "P3a_map": {
+     "region": "PC1_low",
+     "sign": 1.0,
+     "gap_test_pp": 7.541226195457954,
+     "placebo_p95": 2.602952229562023,
+     "p": 0.000999000999000999,
+     "n_test": 1071
+    },
+    "P3b_map_within_quintiles": {
+     "region": "PC1_high",
+     "sign": -1.0,
+     "gap_test_pp": 5.5613211174757735,
+     "placebo_p95": 2.352003973551189,
+     "p": 0.000999000999000999
+    },
+    "adds": true
+   },
+   "trade_freq": {
+    "P3a_single": {
+     "region": "trade_freq_high",
+     "sign": -1.0,
+     "gap_test_pp": 4.381268169610333,
+     "placebo_p95": 2.5855029896135657,
+     "p": 0.002997002997002997,
+     "n_test": 1071
+    },
+    "P3a_map": {
+     "region": "PC1_low",
+     "sign": 1.0,
+     "gap_test_pp": 7.541226195457954,
+     "placebo_p95": 2.602952229562023,
+     "p": 0.000999000999000999,
+     "n_test": 1071
+    },
+    "P3b_map_within_quintiles": {
+     "region": "PC2_low",
+     "sign": -1.0,
+     "gap_test_pp": 2.7275013740639307,
+     "placebo_p95": 2.699486915714653,
+     "p": 0.04995004995004995
+    },
+    "adds": true
+   }
+  },
+  "solo_comportamento": {
+   "P3c": {
+    "cash_rel": {
+     "corr_PC1": 0.2413384288883276,
+     "corr_PC2": 0.41920063021666537
+    },
+    "trade_freq": {
+     "corr_PC1": -0.8187961968754344,
+     "corr_PC2": 0.25807344911545016
+    },
+    "note": "posizioni del test, mappa stimata sul training (divisione di riferimento)"
+   },
+   "cash_rel": {
+    "P3a_single": {
+     "region": "cash_rel_high",
+     "sign": 1.0,
+     "gap_test_pp": 4.5085350444915795,
+     "placebo_p95": 2.702642198535687,
+     "p": 0.006993006993006993,
+     "n_test": 1082
+    },
+    "P3a_map": {
+     "region": "PC1_low",
+     "sign": -1.0,
+     "gap_test_pp": 9.382840333932958,
+     "placebo_p95": 2.6645332784426254,
+     "p": 0.000999000999000999,
+     "n_test": 1082
+    },
+    "P3b_map_within_quintiles": {
+     "region": "PC1_low",
+     "sign": -1.0,
+     "gap_test_pp": 6.854302880148494,
+     "placebo_p95": 2.8866554175522827,
+     "p": 0.000999000999000999
+    },
+    "adds": true
+   },
+   "trade_freq": {
+    "P3a_single": {
+     "region": "trade_freq_high",
+     "sign": -1.0,
+     "gap_test_pp": 6.647043237553921,
+     "placebo_p95": 2.705958855832422,
+     "p": 0.000999000999000999,
+     "n_test": 1082
+    },
+    "P3a_map": {
+     "region": "PC1_low",
+     "sign": -1.0,
+     "gap_test_pp": 9.382840333932958,
+     "placebo_p95": 2.6645332784426254,
+     "p": 0.000999000999000999,
+     "n_test": 1082
+    },
+    "P3b_map_within_quintiles": {
+     "region": "PC1_low",
+     "sign": -1.0,
+     "gap_test_pp": 4.057598148749796,
+     "placebo_p95": 2.3521646505301583,
+     "p": 0.002997002997002997
+    },
+    "adds": true
+   }
+  }
+ },
+ "P3e": {
+  "completo": {
+   "skill": {
+    "map": {
+     "ratio": 8.1721279182663,
+     "p": 0.0033222591362126247,
+     "dist": 0.04427759275695617
+    },
+    "cash_rel": {
+     "ratio": 15.957758969225322,
+     "p": 0.0033222591362126247,
+     "dist": 0.007251914376936908
+    },
+    "trade_freq": {
+     "ratio": 1.2094361719421696,
+     "p": 0.3289036544850498,
+     "dist": 0.0014418485681414752
+    },
+    "adds_vs_cash_rel": false,
+    "adds_vs_trade_freq": true
+   },
+   "rep": {
+    "map": {
+     "ratio": 7.679055035358517,
+     "p": 0.0033222591362126247,
+     "dist": 0.03798434035823159
+    },
+    "cash_rel": {
+     "ratio": 3.8494221036225027,
+     "p": 0.0033222591362126247,
+     "dist": 0.0015902657009118678
+    },
+    "trade_freq": {
+     "ratio": 3.33088206797949,
+     "p": 0.0033222591362126247,
+     "dist": 0.00354520148881698
+    },
+    "adds_vs_cash_rel": true,
+    "adds_vs_trade_freq": true
+   }
+  },
+  "solo_comportamento": {
+   "skill": {
+    "map": {
+     "ratio": 3.691621909455133,
+     "p": 0.0033222591362126247,
+     "dist": 0.022291632331301697
+    },
+    "cash_rel": {
+     "ratio": 15.58257431659682,
+     "p": 0.0033222591362126247,
+     "dist": 0.007251914376936908
+    },
+    "trade_freq": {
+     "ratio": 1.2415467013686066,
+     "p": 0.30564784053156147,
+     "dist": 0.0014418485681414752
+    },
+    "adds_vs_cash_rel": false,
+    "adds_vs_trade_freq": true
+   },
+   "rep": {
+    "map": {
+     "ratio": 3.441199338460032,
+     "p": 0.0033222591362126247,
+     "dist": 0.018292366052242343
+    },
+    "cash_rel": {
+     "ratio": 3.8058831632783496,
+     "p": 0.0033222591362126247,
+     "dist": 0.0015902657009118678
+    },
+    "trade_freq": {
+     "ratio": 3.5536201890641688,
+     "p": 0.0033222591362126247,
+     "dist": 0.00354520148881698
+    },
+    "adds_vs_cash_rel": false,
+    "adds_vs_trade_freq": false
+   }
+  }
+ },
+ "P4": {
+  "completo": {
+   "tail15": {
+    "region": "PC1_low",
+    "sign": 1.0,
+    "gap_test_pp": 4.856823608924671,
+    "placebo_p95": 2.102980155132217,
+    "p": 0.000999000999000999,
+    "n_test": 1071
+   },
+   "tail35": {
+    "region": "PC1_high",
+    "sign": -1.0,
+    "gap_test_pp": 12.637804662712258,
+    "placebo_p95": 2.967238518134734,
+    "p": 0.000999000999000999,
+    "n_test": 1071
+   },
+   "tail25": {
+    "region": "PC1_low",
+    "sign": 1.0,
+    "gap_test_pp": 7.541226195457954,
+    "placebo_p95": 2.602952229562023,
+    "p": 0.000999000999000999,
+    "n_test": 1071
+   },
+   "stable": true
+  },
+  "solo_comportamento": {
+   "tail15": {
+    "region": "PC1_low",
+    "sign": -1.0,
+    "gap_test_pp": 6.794061931583499,
+    "placebo_p95": 1.9242741422173848,
+    "p": 0.000999000999000999,
+    "n_test": 1082
+   },
+   "tail35": {
+    "region": "PC1_low",
+    "sign": -1.0,
+    "gap_test_pp": 11.450322957524516,
+    "placebo_p95": 3.2006988260059357,
+    "p": 0.000999000999000999,
+    "n_test": 1082
+   },
+   "tail25": {
+    "region": "PC1_low",
+    "sign": -1.0,
+    "gap_test_pp": 9.382840333932958,
+    "placebo_p95": 2.6645332784426254,
+    "p": 0.000999000999000999,
+    "n_test": 1082
+   },
+   "stable": true
+  }
+ },
+ "design": {
+  "seed": 20261122,
+  "perms_occ": 1000,
+  "boot": 2000,
+  "split": "occ_maps.pkl (analisi_mercati_save.py)",
+  "matched": "wealth_rel in [0.9, 1.1]",
+  "min_obs_traj": 3,
+  "trade_freq": "n_bid + n_ask (log1p)",
+  "p3b_min_obs_traj_cell": 2
+ }
+}

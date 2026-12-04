@@ -1,0 +1,179 @@
+{
+ "R2": {
+  "depth1_vs_depth6": {
+   "3x3": {
+    "main": {
+     "A_pca_map": 0.6726860868611965,
+     "B_mobility": 0.6784623533521914,
+     "C_mobility_material": 0.6739165402233258
+    },
+    "mean": {
+     "A_pca_map": 0.6713663974559019,
+     "B_mobility": 0.6779154624240443,
+     "C_mobility_material": 0.6770763772420427
+    },
+    "order_main": [
+     "B_mobility",
+     "C_mobility_material",
+     "A_pca_map"
+    ]
+   },
+   "4x4": {
+    "main": {
+     "A_pca_map": 0.6608845945394918,
+     "B_mobility": 0.6853625227060138,
+     "C_mobility_material": 0.6947983890384124
+    },
+    "mean": {
+     "A_pca_map": 0.6669967000080937,
+     "B_mobility": 0.6847878671766064,
+     "C_mobility_material": 0.7025106985922015
+    },
+    "order_main": [
+     "C_mobility_material",
+     "B_mobility",
+     "A_pca_map"
+    ]
+   },
+   "5x5": {
+    "main": {
+     "A_pca_map": 0.677045436616284,
+     "B_mobility": 0.6920383212968836,
+     "C_mobility_material": 0.7288320528490476
+    },
+    "mean": {
+     "A_pca_map": 0.6804014699870806,
+     "B_mobility": 0.6846422823116951,
+     "C_mobility_material": 0.7232003466989323
+    },
+    "order_main": [
+     "C_mobility_material",
+     "B_mobility",
+     "A_pca_map"
+    ]
+   }
+  },
+  "depth3_vs_depth6": {
+   "3x3": {
+    "main": {
+     "A_pca_map": 0.6051538148582293,
+     "B_mobility": 0.596271746967811,
+     "C_mobility_material": 0.6104186052132301
+    },
+    "mean": {
+     "A_pca_map": 0.6068192529395415,
+     "B_mobility": 0.5924210382150468,
+     "C_mobility_material": 0.6213846358352165
+    },
+    "order_main": [
+     "C_mobility_material",
+     "A_pca_map",
+     "B_mobility"
+    ]
+   },
+   "4x4": {
+    "main": {
+     "A_pca_map": 0.5951196964387137,
+     "B_mobility": 0.5894500771390476,
+     "C_mobility_material": 0.6242039371125425
+    },
+    "mean": {
+     "A_pca_map": 0.6003049308568275,
+     "B_mobility": 0.5869222124203937,
+     "C_mobility_material": 0.6359867755878076
+    },
+    "order_main": [
+     "C_mobility_material",
+     "A_pca_map",
+     "B_mobility"
+    ]
+   },
+   "5x5": {
+    "main": {
+     "A_pca_map": 0.5947883812078807,
+     "B_mobility": 0.5880049787917971,
+     "C_mobility_material": 0.6373427511450013
+    },
+    "mean": {
+     "A_pca_map": 0.6075012185149827,
+     "B_mobility": 0.5835681744027262,
+     "C_mobility_material": 0.6410376712466717
+    },
+    "order_main": [
+     "C_mobility_material",
+     "A_pca_map",
+     "B_mobility"
+    ]
+   }
+  }
+ },
+ "C2": {
+  "splits": [
+   {
+    "A_pca_map": 0.4756058301341639,
+    "B_mobility": 0.4903421300432189,
+    "C_mobility_material": 0.4819719760806754
+   },
+   {
+    "A_pca_map": 0.5143540092232658,
+    "B_mobility": 0.4968410717016362,
+    "C_mobility_material": 0.4863341140111549
+   },
+   {
+    "A_pca_map": 0.48941658417236084,
+    "B_mobility": 0.522949513484801,
+    "C_mobility_material": 0.5210259877184087
+   },
+   {
+    "A_pca_map": 0.5075814279160731,
+    "B_mobility": 0.4960925867799857,
+    "C_mobility_material": 0.49783100337220626
+   },
+   {
+    "A_pca_map": 0.4983138968700453,
+    "B_mobility": 0.5136417413139532,
+    "C_mobility_material": 0.48596791977529363
+   },
+   {
+    "A_pca_map": 0.4844629017070285,
+    "B_mobility": 0.4838834295096216,
+    "C_mobility_material": 0.4677628349067614
+   },
+   {
+    "A_pca_map": 0.4805997537243161,
+    "B_mobility": 0.5266195040683778,
+    "C_mobility_material": 0.49220931823486336
+   },
+   {
+    "A_pca_map": 0.4905111427674626,
+    "B_mobility": 0.5205269977706417,
+    "C_mobility_material": 0.5085512390242333
+   },
+   {
+    "A_pca_map": 0.48024160771341884,
+    "B_mobility": 0.5109576582884645,
+    "C_mobility_material": 0.4919718955984258
+   },
+   {
+    "A_pca_map": 0.45638264480768764,
+    "B_mobility": 0.5192594023388142,
+    "C_mobility_material": 0.5104385477782876
+   }
+  ],
+  "mean": {
+   "A_pca_map": 0.4877469799035823,
+   "B_mobility": 0.5081114035299515,
+   "C_mobility_material": 0.494406483650031
+  },
+  "sd": {
+   "A_pca_map": 0.016575600888085015,
+   "B_mobility": 0.015107187742873153,
+   "C_mobility_material": 0.015595778561759345
+  },
+  "ok": {
+   "A_pca_map": true,
+   "B_mobility": true,
+   "C_mobility_material": true
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "completo|matched=False": {
+  "region": "PC1_high",
+  "sign": -1.0,
+  "obs": 28.76,
+  "share_in_EAB": 0.737,
+  "loadings_axis": {
+   "assets_rel": 0.336,
+   "cash_rel": -0.438,
+   "wealth_rel": -0.374,
+   "n_bid": 0.342,
+   "n_ask": 0.041,
+   "mkt_frac": 0.335,
+   "cancel": -0.098,
+   "bid_dev": 0.17,
+   "ask_dev": 0.131,
+   "buy_q": 0.379,
+   "sell_q": 0.053,
+   "buy_dev": 0.344,
+   "sell_dev": 0.061
+  },
+  "profile": {
+   "in_EAB": {
+    "assets_rel": 0.796,
+    "cash_rel": 1.144,
+    "wealth_rel": 1.075,
+    "n_bid": 0.792,
+    "n_ask": 1.151,
+    "mkt_frac": 0.203,
+    "cancel": 0.188,
+    "bid_dev": -0.115,
+    "ask_dev": 0.419,
+    "buy_q": 0.112,
+    "sell_q": 0.193,
+    "buy_dev": 0.08,
+    "sell_dev": 0.236
+   },
+   "out_EAB": {
+    "assets_rel": 1.57,
+    "cash_rel": 0.598,
+    "wealth_rel": 0.79,
+    "n_bid": 1.566,
+    "n_ask": 1.239,
+    "mkt_frac": 0.57,
+    "cancel": 0.129,
+    "bid_dev": 0.184,
+    "ask_dev": 0.729,
+    "buy_q": 0.485,
+    "sell_q": 0.258,
+    "buy_dev": 0.726,
+    "sell_dev": 0.388
+   }
+  }
+ },
+ "completo|matched=True": {
+  "region": "PC1_low",
+  "sign": 1.0,
+  "obs": 7.54,
+  "share_in_EAB": 0.278,
+  "loadings_axis": {
+   "assets_rel": 0.307,
+   "cash_rel": -0.388,
+   "wealth_rel": -0.341,
+   "n_bid": 0.353,
+   "n_ask": 0.121,
+   "mkt_frac": 0.295,
+   "cancel": -0.069,
+   "bid_dev": 0.211,
+   "ask_dev": 0.188,
+   "buy_q": 0.388,
+   "sell_q": 0.12,
+   "buy_dev": 0.379,
+   "sell_dev": 0.138
+  },
+  "profile": {
+   "in_EAB": {
+    "assets_rel": 0.454,
+    "cash_rel": 1.214,
+    "wealth_rel": 1.012,
+    "n_bid": 0.406,
+    "n_ask": 0.863,
+    "mkt_frac": 0.07,
+    "cancel": 0.217,
+    "bid_dev": -0.275,
+    "ask_dev": 0.153,
+    "buy_q": 0.018,
+    "sell_q": 0.107,
+    "buy_dev": -0.062,
+    "sell_dev": 0.012
+   },
+   "out_EAB": {
+    "assets_rel": 1.15,
+    "cash_rel": 0.932,
+    "wealth_rel": 0.996,
+    "n_bid": 1.068,
+    "n_ask": 1.133,
+    "mkt_frac": 0.358,
+    "cancel": 0.158,
+    "bid_dev": -0.04,
+    "ask_dev": 0.391,
+    "buy_q": 0.208,
+    "sell_q": 0.171,
+    "buy_dev": 0.176,
+    "sell_dev": 0.177
+   }
+  }
+ },
+ "solo_comportamento|matched=False": {
+  "region": "PC1_high",
+  "sign": -1.0,
+  "obs": 13.98,
+  "share_in_EAB": 0.734,
+  "loadings_axis": {
+   "assets_rel": 0.258,
+   "n_bid": 0.531,
+   "n_ask": 0.267,
+   "mkt_frac": 0.301,
+   "cancel": -0.123,
+   "bid_dev": 0.105,
+   "ask_dev": 0.103,
+   "buy_q": 0.585,
+   "sell_q": 0.332
+  },
+  "profile": {
+   "in_EAB": {
+    "assets_rel": 0.852,
+    "cash_rel": 1.058,
+    "wealth_rel": 1.022,
+    "n_bid": 0.736,
+    "n_ask": 1.056,
+    "mkt_frac": 0.22,
+    "cancel": 0.206,
+    "bid_dev": -0.097,
+    "ask_dev": 0.443,
+    "buy_q": 0.08,
+    "sell_q": 0.14,
+    "buy_dev": 0.135,
+    "sell_dev": 0.211
+   },
+   "out_EAB": {
+    "assets_rel": 1.409,
+    "cash_rel": 0.84,
+    "wealth_rel": 0.94,
+    "n_bid": 1.731,
+    "n_ask": 1.523,
+    "mkt_frac": 0.483,
+    "cancel": 0.109,
+    "bid_dev": 0.064,
+    "ask_dev": 0.583,
+    "buy_q": 0.583,
+    "sell_q": 0.417,
+    "buy_dev": 0.421,
+    "sell_dev": 0.308
+   }
+  }
+ },
+ "solo_comportamento|matched=True": {
+  "region": "PC1_low",
+  "sign": -1.0,
+  "obs": 9.38,
+  "share_in_EAB": 0.792,
+  "loadings_axis": {
+   "assets_rel": -0.224,
+   "n_bid": -0.504,
+   "n_ask": -0.315,
+   "mkt_frac": -0.274,
+   "cancel": 0.105,
+   "bid_dev": -0.139,
+   "ask_dev": -0.138,
+   "buy_q": -0.574,
+   "sell_q": -0.377
+  },
+  "profile": {
+   "in_EAB": {
+    "assets_rel": 0.849,
+    "cash_rel": 1.043,
+    "wealth_rel": 1.003,
+    "n_bid": 0.727,
+    "n_ask": 1.045,
+    "mkt_frac": 0.223,
+    "cancel": 0.205,
+    "bid_dev": -0.121,
+    "ask_dev": 0.347,
+    "buy_q": 0.077,
+    "sell_q": 0.121,
+    "buy_dev": 0.103,
+    "sell_dev": 0.145
+   },
+   "out_EAB": {
+    "assets_rel": 1.344,
+    "cash_rel": 0.875,
+    "wealth_rel": 0.992,
+    "n_bid": 1.705,
+    "n_ask": 1.484,
+    "mkt_frac": 0.466,
+    "cancel": 0.118,
+    "bid_dev": 0.038,
+    "ask_dev": 0.471,
+    "buy_q": 0.496,
+    "sell_q": 0.318,
+    "buy_dev": 0.298,
+    "sell_dev": 0.257
+   }
+  }
+ }
+}

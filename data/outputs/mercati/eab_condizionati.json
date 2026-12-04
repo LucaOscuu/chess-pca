@@ -1,0 +1,10 @@
+{
+ "nota": "Numeri usati nel paragrafo 'What does this region contain?' (Sez. 3.3.3). Strumento completo, meta di test, ricchezza 0.9-1.1, mappa e regione da analisi_mercati_save.py (seed 20261004). Definiti nel preambolo di Version_3.tex: da spostare in make_numbers.py.",
+ "mkt.eab.buy.in": "15 (% periodi con acquisti, dentro EAB)",
+ "mkt.eab.buy.out": "73 (% periodi con acquisti, fuori EAB)",
+ "mkt.eab.bdev.in": "-0.40 (log prezzo d'acquisto / valore, solo periodi con acquisti, dentro; n=341)",
+ "mkt.eab.bdev.out": "0.24 (stesso, fuori; n=4233)",
+ "mkt.eab.mo.in": "9 (% ordini al mercato, solo periodi con almeno un ordine, dentro)",
+ "mkt.eab.mo.out": "37 (stesso, fuori)",
+ "osservazioni": {"dentro": 2226, "fuori": 5771}
+}
